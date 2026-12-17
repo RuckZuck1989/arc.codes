@@ -1,3 +1,4 @@
+[![Board Status](https://dev.azure.com/timscharfenort890489/326304e7-a155-400f-8081-753c00372c11/f1af88ce-7978-405d-8f16-cacb4580147c/_apis/work/boardbadge/d824b5e5-8413-4b63-bc04-90c54d5e6278)](https://dev.azure.com/timscharfenort890489/326304e7-a155-400f-8081-753c00372c11/_boards/board/t/f1af88ce-7978-405d-8f16-cacb4580147c/Microsoft.RequirementCategory)
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github.com/architect/assets.arc.codes/raw/main/public/architect-logo-light-500b%402x.png">
   <img alt="Architect Logo" src="https://github.com/architect/assets.arc.codes/raw/main/public/architect-logo-500b%402x.png">
